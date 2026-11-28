@@ -113,6 +113,7 @@ race_result = [ "Lando Norris", "Max Verstappen", "Isack Hadjar", "George Russel
 [[races]]
 name = "Las Vegas"
 sprint = false
+race_result = [ "Max Verstappen", "Lando Norris", "Oscar Piastri", "Kimi Antonelli", "Pierre Gasly", "Franco Colapinto", "Lewis Hamilton", "Carlos Sainz", "George Russell", "Charles Leclerc" ]
 
 [[races]]
 name = "Qatar"
